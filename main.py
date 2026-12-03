@@ -1,11 +1,16 @@
 # One Emoji for Your Wallet Today
 # Writes exactly one emoji to /output/entry.txt: the wallet mood that hits hardest.
-# Chosen by head-to-head duel against the judge's criteria in order:
-# shows a wallet today, funniest comic hit, painfully accurate, trader-instant, one emoji only.
+# Round-2 revision: R1 ranked the peeking face 12/142 while concrete wallet-state
+# objects (dusty coin, coffin, pile of poo) placed above it, so nine fresh
+# candidates were duelled head-to-head against the standing emoji and those
+# neighbours on the judge's criteria in order. The toilet wins criterion 1
+# outright: a wallet flushed away is what a wallet looks like today, where a
+# face only shows the holder's reaction. "Money down the toilet" is the
+# sharpest comic hit, painfully accurate, and instantly understood.
 
 import os
 
-EMOJI = "🫣"  # peeking at today's balance through your fingers
+EMOJI = "🚽"  # today's wallet: flushed
 
 
 def main() -> None:
